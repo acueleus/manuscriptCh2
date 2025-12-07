@@ -1,0 +1,10 @@
+legacy,biodiv_metric,biodiv
+agricultural,Richness,1.529851133
+agricultural,Shannon,1.387540691
+agricultural,Simpson,1.292779093
+forested,Richness,5.000452941
+forested,Shannon,3.331348282
+forested,Simpson,2.513098958
+industrial,Richness,4.683363752
+industrial,Shannon,3.670706996
+industrial,Simpson,2.995763514
